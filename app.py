@@ -193,7 +193,7 @@ def ask_ai(prompt, language=None):
         "Easy English": "Answer in very simple, easy-to-understand English.",
         "Roman Urdu": "Answer in Roman Urdu."
     }.get(selected_language, "Answer in clear English.")
-    model_name = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    model_name = "gemini-3.5-flash-lite"
     try:
         response = client.models.generate_content(
             model=model_name,
